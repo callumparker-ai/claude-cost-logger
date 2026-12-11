@@ -2,7 +2,7 @@
 
 A small Python module that records the cost of every Claude API call your scripts make, and sums it up in one line you can post to a chat channel each day.
 
-This is a cleaned-up, standalone version of the logger I run in my own business. There, about 80 automated jobs use Claude every day: picking clips from my live streams, checking them against a rulebook, writing recaps and weekly reports. The whole system costs about $70 a month to run, and this logger is how I know that.
+This is a cleaned-up, standalone version of the logger I run in my own business. There, about 80 automated jobs use Claude every day: picking clips from my live streams, checking them against a rulebook, writing recaps and weekly reports. The API costs for the whole system come to about $70 a month, and this logger is how I know that.
 
 ## The problem
 
