@@ -1,5 +1,7 @@
 # Claude API cost logger
 
+[![tests](https://github.com/callumparker-ai/claude-cost-logger/actions/workflows/tests.yml/badge.svg)](https://github.com/callumparker-ai/claude-cost-logger/actions/workflows/tests.yml)
+
 A small Python module that records the cost of every Claude API call your scripts make, and sums it up in one line you can post to a chat channel each day.
 
 This is a cleaned-up, standalone version of the logger I run in my own business. There, my automations use Claude every day: picking clips from my live streams, checking them against a rulebook, writing recaps and weekly reports. My API use comes to about $70 a month, and this logger is how I know that.
